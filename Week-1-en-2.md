@@ -2,6 +2,7 @@ Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
 Gedaan door: Matthijs Verboon, Job van Dijk, Matthijs Harren
+
 we hebben een trello bord aangemaakt en dat ging goed. Ook het onderling verdelen van de taken ging goed
 # Actoren en rechten
 Gedaan door: Matthijs Verboon
