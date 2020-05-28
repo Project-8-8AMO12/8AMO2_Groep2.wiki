@@ -3,6 +3,7 @@
 De takenlijst gemaakt en een deel van de wiki ingevuld
 **Wat ga je vandaag doen?**
 wiki afronden en beginnen met database
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachte problemen
 
@@ -11,6 +12,7 @@ geen verwachte problemen
 Laravel project aangemaakt
 **Wat ga je vandaag doen?**
 huisstyle/kleurenpalet  maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen verwachte problemen
 
