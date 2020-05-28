@@ -21,5 +21,5 @@ We hebben gekozen voor github desktop omdat dat makkelijk te gebruiken is en ook
 # Laravel Repo
 Gedaan door: Job van Dijk
 
-[Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
+We hebben een nieuw laravel project gemaakt met versie 5.8 . We liepen echter tegen een paar problemen aan met het pushen van het project. Dit is uiteindelijk opgelost en het Laravel project zit nu in de root van de git repository.
 
