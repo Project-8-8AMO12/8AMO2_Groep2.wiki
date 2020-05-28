@@ -1,23 +1,21 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: 
-[In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
-Vermeld hieronder of dat gebeurd is en hoe dat ging]
-
+Gedaan door: Matthijs Verboon, Job van Dijk, Matthijs Harren
+we hebben een trello bord aangemaakt en dat ging goed. Ook het onderling verdelen van de taken ging goed
 # Actoren en rechten
-Gedaan door: 
-[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
+Gedaan door: Matthijs Verboon
+![](https://gyazo.com/c6b2536139fd8fd61e42996e25106ec4)
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: 
-[Evalueer dan als groep hoe het gegaan is. Wat ging goed en wat niet? Hoe hebben jullie problemen opgelost? Welke afspraken hebben jullie gemaakt? Welke desktop app hebben jullie gekozen en waarom? Hoe is jullie kennis van github? Hebben jullie LinkedinLearning cursus gebruikt (https://www.linkedin.com/learning/learning-github) ? Waarom wel of niet?]
+Gedaan door: Job van Dijk
+Over het algemeen ging alles wel goed. Maar we kregen wel een aantal kleine problemen met het openen van het project in de browser met php artisan serve. Dat hebben we opgelost door composer en npm te installeren. De desktop app die we gekozen hebben is github desktop omdat die redelijk makkelijk te gebruiken is en meerdere mensen er al ervaring mee hebben. Onze kennis over github is eigenlijk best goed, omdat we amper tot problemen kwamen en, we het best wel snel gedaan hebben. We hebben geen linkedin learning gebruikt omdat we het eerst zelf wilde proberen voordat we iets gingen opzoeken. En dat lukte ons ook.
 
 # Desktop App
-Gedaan door: 
-[Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
+Gedaan door: Matthijs Verboon, Job van Dijk, Matthijs harren
+We hebben gekozen voor github desktop omdat dat makkelijk te gebruiken is en ook best simpel is
 
 # Laravel Repo
-Gedaan door: 
+Gedaan door: Job van Dijk
 [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
 
