@@ -5,7 +5,7 @@ Gedaan door: Matthijs Verboon, Job van Dijk, Matthijs Harren
 we hebben een trello bord aangemaakt en dat ging goed. Ook het onderling verdelen van de taken ging goed
 # Actoren en rechten
 Gedaan door: Matthijs Verboon
-![](https://gyazo.com/c6b2536139fd8fd61e42996e25106ec4)
+![](https://gyazo.com/c6b2536139fd8fd61e42996e25106ec4.png)
 
 # Evaluatie Oefen-repository aanmaken
 Gedaan door: Job van Dijk
