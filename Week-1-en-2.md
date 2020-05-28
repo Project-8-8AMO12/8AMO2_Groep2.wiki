@@ -10,13 +10,16 @@ Gedaan door: Matthijs Verboon
 
 # Evaluatie Oefen-repository aanmaken
 Gedaan door: Job van Dijk
+
 Over het algemeen ging alles wel goed. Maar we kregen wel een aantal kleine problemen met het openen van het project in de browser met php artisan serve. Dat hebben we opgelost door composer en npm te installeren. De desktop app die we gekozen hebben is github desktop omdat die redelijk makkelijk te gebruiken is en meerdere mensen er al ervaring mee hebben. Onze kennis over github is eigenlijk best goed, omdat we amper tot problemen kwamen en, we het best wel snel gedaan hebben. We hebben geen linkedin learning gebruikt omdat we het eerst zelf wilde proberen voordat we iets gingen opzoeken. En dat lukte ons ook.
 
 # Desktop App
 Gedaan door: Matthijs Verboon, Job van Dijk, Matthijs harren
+
 We hebben gekozen voor github desktop omdat dat makkelijk te gebruiken is en ook best simpel is
 
 # Laravel Repo
 Gedaan door: Job van Dijk
+
 [Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
 
