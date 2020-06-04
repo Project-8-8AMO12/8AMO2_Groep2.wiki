@@ -7,6 +7,7 @@ begonnen met de database
 de database afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 ik heb moeite met migrations maar mijn groepgsgenoten kunnen me daarbij helpen
 
 # Job van Dijk
