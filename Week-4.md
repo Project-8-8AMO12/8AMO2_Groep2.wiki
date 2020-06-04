@@ -4,6 +4,7 @@
 begonnen met de database
 
 **Wat ga je vandaag doen?**
+
 de database afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
