@@ -26,13 +26,16 @@ op dit moment nog niet
 
 # Donderdag
 
-## Naam1
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+heb een begin gemaakt aan de bijenstal pagina
 **Wat ga je vandaag doen?**
 
+verder aan de bijenstal pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+op dit momennt geen
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
