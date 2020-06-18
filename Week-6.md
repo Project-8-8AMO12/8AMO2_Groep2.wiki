@@ -23,13 +23,13 @@ afmaken navbar
 nee
 # Donderdag
 
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+de bijenstal en lidworden pagina zo goed als afgemaakt
 **Wat ga je vandaag doen?**
-
+beginnen aan de winkel pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+op dit moment niet
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
